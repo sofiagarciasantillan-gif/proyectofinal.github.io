@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Preguntas y Respuestas</title>
+</head>
+
+<body>
+
+  <h1>PREGUNTAS Y RESPUESTAS</h1>
+  <h3>Respondé correctamente estas 11 preguntas y ganá el juego :D</h3>
+  <h3> Solo podés equivocarte cinco veces:</h3>
+  <h3>Contador de errores: {{errores}}</h3>
+
+  <h4>{{ pregunta }}</h4>
+
+    <form method="POST">
+
+        <ul>
+
+            {% for opcion in opciones %}
+
+            <li>
+
+                <input
+                    type="radio"
+                    name="respuesta"
+                    value="{{ opcion }}">
+
+                {{ opcion }}
+
+            </li>
+
+            {% endfor %}
+
+        </ul>
+
+        <button type="submit">
+            Enviar
+        </button>
+
+    </form>
+
+    <h4>{{ mensaje }}</h4>
+
+</body>
+
+</html>
